@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Item
+  - Trap
+  - Enermy
+  - Cup
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackGround
+    uniqueID: 3643533325
+    locked: 0
+  - name: Ground
+    uniqueID: 1967619713
+    locked: 0
+  - name: ForeGround
+    uniqueID: 2843198405
+    locked: 0
+  - name: Enermy
+    uniqueID: 1729435247
+    locked: 0
+  - name: Player
+    uniqueID: 96796301
+    locked: 0
+  - name: Item
+    uniqueID: 706516659
+    locked: 0
+  - name: UI
+    uniqueID: 3961569793
+    locked: 0
+  m_RenderingLayers:
+  - Default
